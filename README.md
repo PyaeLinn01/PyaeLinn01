@@ -1,158 +1,70 @@
-<h2 align="left">Hi 👋! My name is Pyae Linn and I'm a Computer Science student with a strong foundation in core CS principles and a deep passion for Artificial Intelligence.</h2>
+# Pyae Linn
 
-<div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=PyaeLinn01&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&locale=en&hide_border=false" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=PyaeLinn01&layout=compact&langs_count=6&theme=dracula&hide_border=false" height="150" />
-</div>
+**AI & ML Engineer · Computer Vision & Spatial AI Researcher**  
+Yangon, Myanmar · [Portfolio](https://pyaelinn01.github.io/) · [LinkedIn](https://www.linkedin.com/in/pyae-linn-2419a62a4/) · [Email](mailto:your-email@gmail.com)
+
+B.C.Sc. (Knowledge Engineering) graduate from the **University of Information Technology (UIT)**, currently applying for an **M.S. in Computer Science** in Taiwan (Fall 2027). My work focuses on **Computer Vision**, **Spatial AI**, **Autonomous 2D/3D Perception**, **ROS**, and **production OCR/MLOps systems**.
 
 ---
 
-## 🛠️ Tech Stack & Skills
+### Selected Publications
 
-### 🖥️ Web Development
+* **myNRC-OCR** — *IEEE JCSSE 2026*  
+  OCR pipeline and benchmark for Myanmar National Registration Card document understanding.
+* **myFoodQA** — *IEEE iSAI-NLP 2025*  
+  Question-answering dataset and modeling for Myanmar culinary and food domain knowledge.
 
-**Frontend:**
-<p>
-  <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=fff&style=for-the-badge" />
+---
+
+### Experience & Education
+
+* **AI Engineer — Global Walkers**  
+  Autonomous vehicle 2D/3D perception, Bird's-Eye View (BEV) annotation pipelines, ROS, and Computer Vision.
+* **AI Engineer — Dinger**  
+  Production Optical Character Recognition (OCR) systems and applied machine learning pipelines.
+* **B.C.Sc. in Knowledge Engineering** — University of Information Technology (UIT), Yangon
+* **Certificate in Computer and Data Science** — MIT Emerging Talent
+
+---
+
+### Featured Repositories
+
+| Repository | Focus Area | Summary |
+| :--- | :--- | :--- |
+| [**BEV_Label_Generating_Using_2D_Segmentation**](https://github.com/PyaeLinn01/BEV_Label_Generating_Using_2D_Segmentation) | Autonomous Perception | Automated Bird's-Eye View (BEV) label generation from 2D semantic segmentation outputs. |
+| [**BEV_3D_To_2D_Annotation_Generating**](https://github.com/PyaeLinn01/BEV_3D_To_2D_Annotation_Generating) | Spatial AI / 3D Vision | Projection pipeline converting 3D bounding annotations into 2D/BEV supervision labels. |
+| [**tesstrain**](https://github.com/PyaeLinn01/tesstrain) | OCR / Document AI | Custom Tesseract OCR model training and fine-tuning pipeline. |
+| [**Face-Care**](https://github.com/PyaeLinn01/Face-Care) | Computer Vision | YOLO-based facial skin condition detection and recommendation system. |
+| [**fruit-freshness-detector**](https://github.com/PyaeLinn01/fruit-freshness-detector) | Computer Vision | PyTorch & OpenCV classifier for real-time produce freshness grading (Hackathon Winner). |
+| [**Text-to-Image-Generator**](https://github.com/PyaeLinn01/Text-to-Image-Generator) | Generative AI | Diffusion-based image synthesis workflow powered by Stable Diffusion. |
+| [**Phishing-URL-Detector**](https://github.com/PyaeLinn01/Phishing-URL-Detector) | Applied ML / Security | Machine learning classifier for detecting malicious and phishing URLs. |
+| [**Gestured_Cubic**](https://github.com/PyaeLinn01/Gestured_Cubic) | Interactive CV | Hand-gesture controlled 3D cube manipulation using real-time vision tracking. |
+
+---
+
+### Technical Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **AI, Vision & Perception** | PyTorch, TensorFlow, OpenCV, YOLO, Stable Diffusion, ROS, 2D/3D Perception, LLMs, Agentic AI, MCP |
+| **MLOps & Infrastructure** | MLflow, DVC, Docker, Google Cloud, FastAPI, Flask, Streamlit, Git |
+| **Languages & Web** | Python, C++, Java, JavaScript, React, Node.js, SQL (MySQL, SQLite), PHP, Laravel |
+
+---
+
+### Selected Honors & Credentials
+
+* **2x IEEE Published Researcher** — IEEE iSAI-NLP 2025 & IEEE JCSSE 2026
+* **Winner** — Samsung Innovation Campus AI Hackathon 2024 (*Freshify*)
+* **Winner** — Code2Career Hackathon 2024
+* **MIT Emerging Talent** — Foundations in Computer Science & Data Science
+* **Bertelsmann Next Gen Tech Booster** — AI Track Scholarship Recipient
+* **ITPEC Information Technology Passport Examination** — Certified (`MMIP23A00547`)
+* **Hackathon Mentor** — Supporting student builders in AI and software competitions
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=PyaeLinn01&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=false&title_color=6366f1&icon_color=6366f1" height="145" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=PyaeLinn01&layout=compact&langs_count=6&theme=transparent&hide_border=false&title_color=6366f1" height="145" />
 </p>
-
-**Backend:**
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Apache-D22128?logo=apache&logoColor=fff&style=for-the-badge" />
-</p>
-
----
-
-### 🤖 AI & Machine Learning
-
-<p>
-  <img src="https://img.shields.io/badge/Algorithms-3776AB?logo=python&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?logo=tensorflow&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?logo=tensorflow&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/NLP-4B8BBE?logo=python&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLMs-FFB300?logo=openai&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-5C2D91?logo=opencv&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MLflow-019733?logo=mlflow&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Data%20Version%20Control-945DD6?logo=dvc&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Model%20Context%20Protocol-FF6F00?logo=tensorflow&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Agentic%20AI-FF6F00?logo=tensorflow&logoColor=fff&style=for-the-badge" />
-</p>
-
----
-
-### ⚙️ Tools & Platforms
-
-**Deployment:**
-<p>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Heroku-430098?logo=heroku&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?logo=googlecloud&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=for-the-badge" />
-</p>
-
-**Frameworks & Libraries:**
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=fff&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/OpenCV-5C2D91?logo=opencv&logoColor=fff&style=for-the-badge" />
-</p>
-
-**Version Control:**
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=for-the-badge" />
-</p>
-
----
-
-## 🌎 Key Projects
-
-| Project Name | Description | Technologies |
-| ------------ | ----------- | ------------ |
-| [Relief Buddy](https://reliefbuddy.streamlit.app/) | AI chatbot for mental health support using NLP | Python, Streamlit |
-| [Fresh or Not](https://fresh-or-not.streamlit.app/) | Fruit freshness detector using PyTorch and OpenCV | PyTorch, OpenCV |
-| [FaceCare](http://facecare.streamlit.app/) | Skin condition detection and skincare advice | YOLO, Computer Vision |
-| [Text-to-Image Generator](https://github.com/PyaeLinn01/Text-to-Image-Generator) | Image generation with Stable Diffusion | Python, StableDiffusion |
-| [One Fashion Shop](https://pyaelinn01.github.io/One-Fashion-Shop-Website-Design/) | E-commerce website | HTML, CSS, JavaScript |
-| [Healthcare System](https://github.com/PyaeLinn01/HealthCare-System-JEE) | Healthcare management web app | Java (JEE) |
-| [Coffee Shop Website](https://github.com/PyaeLinn01/Coffee_Shop_Website) | Coffee shop website | PHP, HTML |
-| [Portfolio Website](https://pyaelinn01.github.io/Portfolio/) | Personal portfolio | HTML, CSS, JavaScript |
-
----
-
-## 🏆 Achievements
-
-- 🥇 **Samsung Innovation Campus AI Hackathon 2024** – *Winner*, built "Freshify", a fruit freshness & recipe recommendation app.
-- 🎓 **AI Comprehensive Course** – Completed 40-hour course on AI & LLMs at Samsung Innovation Campus.
-- 🌟 **Bertelsmann Sponsorship** – Enrolled in AI Track via Next Gen Tech Booster.
-- 🏅 **Information Technology Passport Examination** – Passed under Tech Pro Exam Council (MMIP23A00547).
-- 🎖 **MIT Emerging Talent** – Accepted for MIT Emerging Talent Foundations in CS & Data Science.
-
----
-
-## 🧭 Programming Journey
-
-I began my journey by exploring web development, computer architecture, and AI. Through **online courses**, **YouTube tutorials**, and **hands-on projects**, I found a deep passion for AI and building impactful solutions.
-
----
-
-## 🚀 Certifications
-
-- Samsung Innovation Campus AI Hackathon Winner 2024  
-- AI Comprehensive Course Graduate from Samsung Innovation Campus  
-- Foundations of Generative AI (Udacity)
-
----
-
-## 🎮 About Me
-
-- 🎓 3rd Year **Computer Science** Student at **UIT**  
-- 🎮 Passionate about **Gaming**, **Technology**, **AI**, and **Machine Learning**  
-- 🤝 Open to collaboration and innovative ideas  
-
----
-
-## 🌐 Connect with Me
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/pyae-linn-2419a62a4/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" />
-  </a>
-  <a href="mailto:your-email@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="35" />
-  </a>
-  <a href="https://pyaelinn01.github.io/Portfolio/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=google-chrome&label=&color=4285F4&logoColor=white&style=for-the-badge" height="35" />
-  </a>
-</div>
-
----
-
-## 💡 Fun Facts
-
-- 💥 I love hackathons, tech competitions, and turning ideas into working projects.  
-- 🧠 Currently working on AI and web development projects.
-
----
-
-<br clear="both" />
-
-
-## 🐍 Contribution Snake
-
-<img src="https://raw.githubusercontent.com/PyaeLinn01/PyaeLinn01/output/snake.svg" alt="Snake animation" />
-
-
-###
