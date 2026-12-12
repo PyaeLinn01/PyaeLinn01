@@ -1,7 +1,7 @@
 # Pyae Linn
 
 **AI & ML Engineer · Computer Vision & Spatial AI Researcher**  
-Yangon, Myanmar · [Portfolio](https://pyaelinn01.github.io/) · [LinkedIn](https://www.linkedin.com/in/pyae-linn-2419a62a4/) · [Email](mailto:your-email@gmail.com)
+Yangon, Myanmar · [Portfolio](https://pyaelinn01.github.io/) · [LinkedIn](https://www.linkedin.com/in/pyae-linn-2419a62a4/) · [Email](pyaelinndev@gmail.com)
 
 B.C.Sc. (Knowledge Engineering) graduate from the **University of Information Technology (UIT)**, currently applying for an **M.S. in Computer Science** in Taiwan (Fall 2027). My work focuses on **Computer Vision**, **Spatial AI**, **Autonomous 2D/3D Perception**, **ROS**, and **production OCR/MLOps systems**.
 
@@ -9,9 +9,9 @@ B.C.Sc. (Knowledge Engineering) graduate from the **University of Information Te
 
 ### Selected Publications
 
-* **myNRC-OCR** — *IEEE JCSSE 2026*  
+- [**myNRC-OCR**](https://ieeexplore.ieee.org/document/11597059) — *IEEE JCSSE 2026*  
   OCR pipeline and benchmark for Myanmar National Registration Card document understanding.
-* **myFoodQA** — *IEEE iSAI-NLP 2025*  
+- [**myFoodQA**](https://ieeexplore.ieee.org/document/11320506) — *IEEE iSAI-NLP 2025*  
   Question-answering dataset and modeling for Myanmar culinary and food domain knowledge.
 
 ---
